@@ -1,11 +1,12 @@
 from typing import Any, Dict, List, Tuple, Type
 
+
 class LimitedAttributesMeta(type):
     def __new__(
-        mcs: Type["LimitedAttributesMeta"],
-        name: str,
-        bases: Tuple[type, ...],
-        namespace: Dict[str, Any]
+            mcs: Type["LimitedAttributesMeta"],
+            name: str,
+            bases: Tuple[type, ...],
+            namespace: Dict[str, Any]
     ) -> "LimitedAttributesMeta":
         """a creating new class function"""
         user_attributes: List[str] = [
@@ -26,5 +27,6 @@ class LimitedClass(metaclass=LimitedAttributesMeta):
     attr1: int = 1
     attr2: int = 2
     attr3: int = 3
+
 
 print("Class created successfully!")

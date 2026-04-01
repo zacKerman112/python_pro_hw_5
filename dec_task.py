@@ -10,6 +10,7 @@ def log_methods(cls: T) -> T:
         if callable(attr_value) and not attr_name.startswith("__"):
             def make_wrapper(func: Callable[..., Any]) -> Callable[..., Any]:
                 """a making wrapper function"""
+
                 @functools.wraps(func)
                 def wrapper(*args: Any, **kwargs: Any) -> Any:
                     """wrapper itself"""

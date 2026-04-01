@@ -1,5 +1,6 @@
 from typing import Any, Callable, Dict, Tuple
 
+
 class Proxy:
     def __init__(self, target_obj: Any) -> None:
         """an initialising function"""
@@ -25,6 +26,7 @@ class Proxy:
 
         return attr
 
+
 class SmartHomeScanner:
     def scan_network(self, timeout: int = 5) -> str:
         """scanning function"""
@@ -33,6 +35,7 @@ class SmartHomeScanner:
     def connect_device(self, device_id: str) -> str:
         """a connection func"""
         return f"Device {device_id} connected!"
+
 
 scanner: SmartHomeScanner = SmartHomeScanner()
 proxy_scanner: Proxy = Proxy(scanner)

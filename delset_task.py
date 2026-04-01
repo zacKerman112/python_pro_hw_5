@@ -1,5 +1,6 @@
 from typing import Any
 
+
 class MutableClass:
     def add_attr(self, name: str, value: Any) -> None:
         """a function for adding an attribute"""
@@ -13,6 +14,7 @@ class MutableClass:
             print(f"An attribute '{name}' has been deleted successfully")
         else:
             print(f"Could not find an attribute '{name}'")
+
 
 obj: MutableClass = MutableClass()
 
