@@ -1,7 +1,7 @@
 from typing import Any, Callable
 
 def call_function(obj: Any, method_name: str, *args: Any) -> Any:
-
+    """a calling function"""
     method: Callable[..., Any] = getattr(obj, method_name)
 
     return method(*args)
@@ -9,9 +9,11 @@ def call_function(obj: Any, method_name: str, *args: Any) -> Any:
 
 class Calculator:
     def add(self, a: int, b: int) -> int:
+        """an adding function"""
         return a + b
 
     def subtract(self, a: int, b: int) -> int:
+        """a substracting function"""
         return a - b
 
 

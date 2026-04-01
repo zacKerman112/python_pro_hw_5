@@ -2,6 +2,7 @@ from typing import Any, List, Dict
 
 
 def analyze_object(obj: Any) -> None:
+    """an analysing function"""
     print("======== Object analysis ========")
     print()
 
@@ -29,9 +30,11 @@ def analyze_object(obj: Any) -> None:
 
 class MyClass:
     def __init__(self, value: Any) -> None:
+        """an initialising func"""
         self.value: Any = value
 
     def say_hello(self) -> str:
+        """a hello-saying function"""
         return f"Hello, {self.value}"
 
 

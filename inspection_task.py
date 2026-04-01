@@ -5,6 +5,7 @@ from types import ModuleType
 
 
 def analyse_module(module_name: str) -> None:
+    """an analysing module function"""
     try:
         module: ModuleType = importlib.import_module(module_name)
     except ImportError:
