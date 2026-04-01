@@ -20,7 +20,6 @@ def analyze_object(obj: Any) -> None:
 
         obj_dict: Dict[str, Any] = obj.__dict__
         for attr_name, attr_value in obj_dict.items():
-            # .__name__ всегда возвращает строку
             attr_type: str = type(attr_value).__name__
             print(f"Attribute '{attr_name}: type {attr_type}'")
             print()
