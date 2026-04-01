@@ -2,10 +2,12 @@ from typing import Any
 
 class MutableClass:
     def add_attr(self, name: str, value: Any) -> None:
+        """a function for adding an attribute"""
         setattr(self, name, value)
         print(f"An attribute '{name}' has been set successfully")
 
     def del_attr(self, name: str) -> None:
+        """a deleting attribute function"""
         if hasattr(self, name):
             delattr(self, name)
             print(f"An attribute '{name}' has been deleted successfully")

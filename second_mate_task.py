@@ -7,6 +7,7 @@ class LimitedAttributesMeta(type):
         bases: Tuple[type, ...],
         namespace: Dict[str, Any]
     ) -> "LimitedAttributesMeta":
+        """a creating new class function"""
         user_attributes: List[str] = [
             attr for attr in namespace
             if not attr.startswith("__")

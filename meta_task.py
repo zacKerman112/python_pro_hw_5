@@ -7,6 +7,7 @@ class SingletonMeta(type):
     _instances: Dict[Type[Any], Any] = {}
 
     def __call__(cls: Type[T], *args: Any, **kwargs: Any) -> T:
+        """a calling function"""
         if cls not in cls._instances:
             instance: T = super().__call__(*args, **kwargs)
             cls._instances[cls] = instance
@@ -16,6 +17,7 @@ class SingletonMeta(type):
 
 class Singleton(metaclass=SingletonMeta):
     def __init__(self) -> None:
+        """an initialising func"""
         print("Creating instance")
 
 
